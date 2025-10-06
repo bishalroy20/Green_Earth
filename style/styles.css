@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+
+.active{
+    background-color: green;
+    color: whitesmoke;
+}
+
+
