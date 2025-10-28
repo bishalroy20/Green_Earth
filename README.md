@@ -1,4 +1,4 @@
-
+Live Link :  https://green-earth-2025.netlify.app/
 
 #### 1) What is the difference between var, let, and const?
 
@@ -52,6 +52,7 @@ const name = "PH";
 const message = `Hello, ${name}!`;
 
 It is different from string concatenation because it doesnot need '+' for multiline or '\n' . 
+
 
 
 
